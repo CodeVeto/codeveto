@@ -50,6 +50,12 @@ node cli/codeveto.mjs robots --out ./robots.txt
 node cli/codeveto.mjs fingerprint --project my-repo
 ```
 
+## AI Assistance Disclosure (Optional Announcement)
+
+CodeVeto encourages **mutual transparency**: just as we ask AI providers to disclose training data and respect licenses, authors who wish to acknowledge AI assistance in their work can include an optional `aiAssistanceDisclosure` block in `ai-policy.json` (or pass `--ai-assist "Gemini Neon"` in the CLI).
+
+> **Disclosure:** This project was built with the assistance of **Gemini Neon** under human direction.
+
 ## License & Legal Notice
 
 This repository is licensed under **`CV-NO-TRAIN-1.0`** — see [`LICENSE`](./LICENSE) and [`ai-policy.json`](./ai-policy.json). Maintained under the [CodeVeto](https://github.com/CodeVeto) GitHub organization.

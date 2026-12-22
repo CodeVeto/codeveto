@@ -36,5 +36,11 @@
   "canary": {
     "enabled": true,
     "publicCanaryId": "CODEVETO-CANARY:00000000-0000-0000-0000-000000000000"
+  },
+  "aiAssistanceDisclosure": {
+    "disclosed": true,
+    "statement": "This project was built with the assistance of Gemini Neon.",
+    "models": ["Gemini Neon"],
+    "scope": "drafting, documentation, and coding assistance under human direction"
   }
 }

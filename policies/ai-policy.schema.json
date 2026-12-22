@@ -74,6 +74,19 @@
         "enabled": { "type": "boolean" },
         "publicCanaryId": { "type": "string" }
       }
+    },
+    "aiAssistanceDisclosure": {
+      "type": "object",
+      "description": "Optional author-declared disclosure acknowledging AI tools or models that assisted in creating the project.",
+      "properties": {
+        "disclosed": { "type": "boolean" },
+        "statement": { "type": "string" },
+        "models": {
+          "type": "array",
+          "items": { "type": "string" }
+        },
+        "scope": { "type": "string" }
+      }
     }
   }
 }

@@ -111,6 +111,7 @@ function cmdInit(args) {
   const project = args.project || targetDir.split("/").pop();
   const author = args.author || "Copyright Holder";
   const sponsorUrl = args.sponsor || "https://github.com/sponsors/your-handle";
+  const aiAssist = typeof args["ai-assist"] === "string" ? args["ai-assist"].trim() : "";
   const canaryId = `CODEVETO-CANARY:${randomUUID()}`;
   const crawlerData = loadCrawlers();
 
@@ -143,12 +144,25 @@ function cmdInit(args) {
       enabled: true,
       publicCanaryId: canaryId,
     },
+    ...(aiAssist
+      ? {
+          aiAssistanceDisclosure: {
+            disclosed: true,
+            statement: `This project was built with the assistance of ${aiAssist}.`,
+            models: aiAssist.split(",").map((s) => s.trim()).filter(Boolean),
+          },
+        }
+      : {}),
   };
 
   mkdirSync(targetDir, { recursive: true });
   writeFileSync(resolve(targetDir, "ai-policy.json"), JSON.stringify(policy, null, 2) + "\n");
 
+  const disclosureLine = aiAssist
+    ? `\n## AI Assistance Disclosure\n\nThis project was built with the assistance of **${aiAssist}** under human direction.\n`
+    : "";
   const aiPolicyMd = readFileSync(resolve(ROOT, "policies/AI_POLICY.md"), "utf8")
+    + disclosureLine
     + `\n<!-- ${canaryId} -->\n`;
   writeFileSync(resolve(targetDir, "AI_POLICY.md"), aiPolicyMd);
 
@@ -241,7 +255,7 @@ function printHelp() {
   console.log(`CodeVeto CLI v1.0.0
 
 Usage:
-  node codeveto.mjs init [--license CV-NO-TRAIN-1.0] [--profile de-claude] [--dir .] [--web]
+  node codeveto.mjs init [--license CV-NO-TRAIN-1.0] [--profile de-claude] [--ai-assist "Gemini Neon"] [--dir .] [--web]
   node codeveto.mjs robots [--profile de-claude] [--out robots.txt]
   node codeveto.mjs fingerprint [--project name] [--dir .]
   node codeveto.mjs verify [--dir .]
