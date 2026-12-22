@@ -6,6 +6,8 @@
 
 **CodeVeto** is a modular, vendor-neutral toolkit that helps developers and open-source maintainers protect human-authored work from unauthorized commercial AI training, while still allowing ethical research, transparent attribution, and zero-retention coding assistance ("vibe coding").
 
+> Read [**`ORIGINS.md`**](./ORIGINS.md) for the story behind CodeVeto, the December 2026 "Declaude" incident, and the project's founding reflections.
+
 ---
 
 ## Modules
