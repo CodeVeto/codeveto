@@ -1,0 +1,79 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://codeveto.github.io/schemas/ai-policy.schema.json",
+  "title": "CodeVeto AI Policy Manifest",
+  "type": "object",
+  "required": ["spec", "license", "tdmReservation", "training", "vibeCoding"],
+  "properties": {
+    "spec": {
+      "type": "string",
+      "const": "codeveto/1.0"
+    },
+    "project": {
+      "type": "string",
+      "description": "Canonical project or repository name."
+    },
+    "license": {
+      "type": "string",
+      "enum": [
+        "CV-NO-TRAIN-1.0",
+        "CV-OPEN-AI-1.0",
+        "CV-ATTR-FUND-1.0",
+        "CV-NC-AI-1.0",
+        "CV-RIDER-1.0"
+      ]
+    },
+    "baseLicense": {
+      "type": "string",
+      "description": "Optional SPDX identifier when using CV-RIDER-1.0 (e.g., MIT, Apache-2.0)."
+    },
+    "tdmReservation": {
+      "type": "boolean",
+      "description": "EU DSM Directive Article 4(3) Text & Data Mining opt-out reservation."
+    },
+    "training": {
+      "type": "object",
+      "required": ["commercial", "nonCommercial", "openWeightsOnly"],
+      "properties": {
+        "commercial": { "type": "boolean" },
+        "nonCommercial": { "type": "boolean" },
+        "openWeightsOnly": { "type": "boolean" },
+        "requireAttribution": { "type": "boolean" },
+        "requireSponsorship": { "type": "boolean" }
+      }
+    },
+    "vibeCoding": {
+      "type": "object",
+      "required": ["allowZeroRetentionInference", "forbidRetrainingOnOutputs"],
+      "properties": {
+        "allowZeroRetentionInference": { "type": "boolean" },
+        "forbidRetrainingOnOutputs": { "type": "boolean" }
+      }
+    },
+    "crawlers": {
+      "type": "object",
+      "properties": {
+        "defaultAction": { "type": "string", "enum": ["disallow", "allow"] },
+        "blockedUserAgents": {
+          "type": "array",
+          "items": { "type": "string" }
+        }
+      }
+    },
+    "attribution": {
+      "type": "object",
+      "properties": {
+        "author": { "type": "string" },
+        "sponsorUrl": { "type": "string", "format": "uri" },
+        "licensingContact": { "type": "string" }
+      }
+    },
+    "canary": {
+      "type": "object",
+      "properties": {
+        "enabled": { "type": "boolean" },
+        "publicCanaryId": { "type": "string" }
+      }
+    }
+  }
+}

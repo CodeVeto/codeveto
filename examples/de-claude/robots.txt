@@ -1,0 +1,16 @@
+# CodeVeto Targeted Blocklist — Profile: de-claude (December 2026)
+# Reason: Require corporate leadership accountability for disclosure and
+# authorization when training commercial models on open-source resources.
+
+User-agent: ClaudeBot
+Disallow: /
+
+User-agent: Claude-Web
+Disallow: /
+
+User-agent: anthropic-ai
+Disallow: /
+
+# Upstream web archive frequently ingested into commercial corpora
+User-agent: CCBot
+Disallow: /

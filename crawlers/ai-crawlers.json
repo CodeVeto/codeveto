@@ -1,0 +1,147 @@
+{
+  "version": "1.0.0",
+  "updated": "2026-12-22",
+  "description": "Curated registry of known AI training crawlers, RAG search bots, and web scrapers.",
+  "crawlers": [
+    {
+      "userAgent": "GPTBot",
+      "owner": "OpenAI",
+      "category": "training",
+      "defaultBlock": true,
+      "description": "OpenAI web crawler used to collect training data for GPT models."
+    },
+    {
+      "userAgent": "OAI-SearchBot",
+      "owner": "OpenAI",
+      "category": "search-ai",
+      "defaultBlock": false,
+      "description": "OpenAI search indexing bot for ChatGPT search results."
+    },
+    {
+      "userAgent": "ChatGPT-User",
+      "owner": "OpenAI",
+      "category": "assistant-fetch",
+      "defaultBlock": false,
+      "description": "On-demand page fetcher triggered by ChatGPT user prompts."
+    },
+    {
+      "userAgent": "ClaudeBot",
+      "owner": "Anthropic",
+      "category": "training",
+      "defaultBlock": true,
+      "description": "Anthropic crawler collecting public web data for Claude model training."
+    },
+    {
+      "userAgent": "Claude-Web",
+      "owner": "Anthropic",
+      "category": "training",
+      "defaultBlock": true,
+      "description": "Legacy Anthropic web crawler for Claude datasets."
+    },
+    {
+      "userAgent": "anthropic-ai",
+      "owner": "Anthropic",
+      "category": "training",
+      "defaultBlock": true,
+      "description": "Anthropic automated dataset ingestion agent."
+    },
+    {
+      "userAgent": "Google-Extended",
+      "owner": "Google",
+      "category": "training",
+      "defaultBlock": true,
+      "description": "Control token for opting out of Gemini and Vertex AI generative training."
+    },
+    {
+      "userAgent": "GoogleOther",
+      "owner": "Google",
+      "category": "scraper",
+      "defaultBlock": true,
+      "description": "Generic Google R&D and internal crawling agent."
+    },
+    {
+      "userAgent": "CCBot",
+      "owner": "Common Crawl",
+      "category": "training",
+      "defaultBlock": true,
+      "description": "Common Crawl archive widely ingested into commercial AI training corpora."
+    },
+    {
+      "userAgent": "Bytespider",
+      "owner": "ByteDance",
+      "category": "training",
+      "defaultBlock": true,
+      "description": "ByteDance crawler used for Doubao/LLM training and data collection."
+    },
+    {
+      "userAgent": "Meta-ExternalAgent",
+      "owner": "Meta",
+      "category": "training",
+      "defaultBlock": true,
+      "description": "Meta crawler used for Llama training and AI product improvement."
+    },
+    {
+      "userAgent": "FacebookBot",
+      "owner": "Meta",
+      "category": "training",
+      "defaultBlock": true,
+      "description": "Meta crawler for speech/language model training."
+    },
+    {
+      "userAgent": "Applebot-Extended",
+      "owner": "Apple",
+      "category": "training",
+      "defaultBlock": true,
+      "description": "Control token to opt out of Apple Intelligence foundation model training."
+    },
+    {
+      "userAgent": "Amazonbot",
+      "owner": "Amazon",
+      "category": "training",
+      "defaultBlock": true,
+      "description": "Amazon crawler supporting Alexa and Nova foundation models."
+    },
+    {
+      "userAgent": "PerplexityBot",
+      "owner": "Perplexity",
+      "category": "search-ai",
+      "defaultBlock": true,
+      "description": "Perplexity AI answer-engine indexer."
+    },
+    {
+      "userAgent": "Cohere-ai",
+      "owner": "Cohere",
+      "category": "training",
+      "defaultBlock": true,
+      "description": "Cohere data retrieval and model training agent."
+    },
+    {
+      "userAgent": "Diffbot",
+      "owner": "Diffbot",
+      "category": "scraper",
+      "defaultBlock": true,
+      "description": "Commercial knowledge-graph and AI dataset scraper."
+    },
+    {
+      "userAgent": "Timpibot",
+      "owner": "Timpi",
+      "category": "scraper",
+      "defaultBlock": true,
+      "description": "Decentralized web index frequently resold for AI datasets."
+    },
+    {
+      "userAgent": "ImagesiftBot",
+      "owner": "Hive",
+      "category": "training",
+      "defaultBlock": true,
+      "description": "Image and multimodal AI dataset scraper."
+    },
+    {
+      "userAgent": "OMGili",
+      "owner": "Webz.io",
+      "category": "scraper",
+      "defaultBlock": true,
+      "description": "Commercial web data broker supplying LLM training feeds."
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "spec": "codeveto/1.0",
+  "profile": "de-claude",
+  "project": "example-de-claude-project",
+  "license": "CV-ATTR-FUND-1.0",
+  "tdmReservation": true,
+  "rationale": "Adopted in response to the December 2026 Declaude backlash. Corporate leadership—not AI—bears responsibility for open-source training disclosure, prior authorization, and fair community governance.",
+  "training": {
+    "commercial": false,
+    "nonCommercial": true,
+    "openWeightsOnly": false,
+    "requireAttribution": true,
+    "requireSponsorship": true
+  },
+  "vibeCoding": {
+    "allowZeroRetentionInference": true,
+    "forbidRetrainingOnOutputs": true
+  },
+  "crawlers": {
+    "defaultAction": "disallow",
+    "blockedUserAgents": [
+      "ClaudeBot",
+      "Claude-Web",
+      "anthropic-ai",
+      "CCBot"
+    ]
+  },
+  "attribution": {
+    "author": "Your Name or Org",
+    "sponsorUrl": "https://github.com/sponsors/your-handle",
+    "licensingContact": "licensing@example.org"
+  },
+  "canary": {
+    "enabled": true,
+    "publicCanaryId": "CODEVETO-CANARY:dec20260-de00-4c1a-8de0-000000002026"
+  }
+}
